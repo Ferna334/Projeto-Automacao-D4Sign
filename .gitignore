@@ -1,0 +1,38 @@
+# ==========================================
+# IGNORAR ARQUIVOS DO PYTHON
+# ==========================================
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# ==========================================
+# IGNORAR ARQUIVOS DO PYTEST E RELATÓRIOS
+# ==========================================
+.pytest_cache/
+.cache/
+
+# ==========================================
+# IGNORAR EVIDÊNCIAS E TESTES LOCAIS
+# ==========================================
+evidencias/
+*.html
+*.png
+*.jpg
+*.jpeg
+*.pdf
+playwright-report/
+test-results/
+
+# ==========================================
+# IGNORAR AMBIENTES VIRTUAIS (Caso use no futuro)
+# ==========================================
+venv/
+.venv/
+env/
+
+# ==========================================
+# IGNORAR ARQUIVOS DO SISTEMA OPERACIONAL
+# ==========================================
+.DS_Store
+Thumbs.db

@@ -62,7 +62,7 @@ pytest tests/ --headed -s --html=evidencias/relatorio.html --self-contained-html
 
 Após a execução do comando acima, basta ir na pasta evidencias e abrir o arquivo relatorio.html no seu navegador para ver o resultado formatado!
 
-💡 Desafios Superados
+Desafios Superados
 Durante o desenvolvimento, a plataforma da D4Sign apresentou pop-ups dinâmicos (como o balão de "Novidade!") e camadas invisíveis (.modal-backdrop).
 O projeto foi adaptado para lidar com esses bloqueadores visuais utilizando esperas inteligentes e estratégias avançadas para garantir que a automação não travasse.
 

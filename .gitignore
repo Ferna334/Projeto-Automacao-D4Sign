@@ -20,7 +20,6 @@ evidencias/
 *.png
 *.jpg
 *.jpeg
-*.pdf
 playwright-report/
 test-results/
 
